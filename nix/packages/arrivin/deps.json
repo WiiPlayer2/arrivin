@@ -10,6 +10,11 @@
     "hash": "sha256-og61c0MwS6gwhNeGEjBvlGZT97WZrg1/4tOpnthjJ1I="
   },
   {
+    "pname": "FunicularSwitch.Generators",
+    "version": "4.6.0",
+    "hash": "sha256-Sied9BSAq7js69nOCd4xeOe3x9x0DdPmCBbRuzI+WMo="
+  },
+  {
     "pname": "HotChocolate.Language.SyntaxTree",
     "version": "15.1.11",
     "hash": "sha256-O++Kov1DDoZWUIE0ZMGWGacdk1WcNQGbI/KFrDGXPHM="
@@ -516,7 +521,7 @@
   },
   {
     "pname": "Vogen",
-    "version": "8.0.2",
-    "hash": "sha256-ktmEgd8gyHoXc93zZBpwKVwpNs9MxL7Iyhy5+q3OYE0="
+    "version": "8.0.7",
+    "hash": "sha256-1nzSn5AsgU0Xfa44qlX1XZpnS0/JUpQC2J+PssCUEic="
   }
 ]
