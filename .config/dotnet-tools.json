@@ -4,7 +4,8 @@
   "tools": {
     "strawberryshake.tools": {
       "version": "15.1.11",
-      "commands": ["dotnet-graphql"]
+      "commands": ["dotnet-graphql"],
+      "rollForward": true
     }
   }
 }
